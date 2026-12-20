@@ -1,5 +1,8 @@
 #!/usr/bin/env zsh
 
+# Alfred runs scripts without a login shell, so /opt/homebrew/bin may be missing
+export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
+
 address="${address_or_state1}"
 state="${address_or_state2}"
 
