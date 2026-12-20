@@ -19,6 +19,7 @@ AIRPD_PRODUCT_INDX = {
     8223: "AirPods Max (USB-C)",
     8228: "AirPods Pro 2 with MagSafe Charging Case (USB-C)",
     8231: "AirPods Pro 3",
+    8240: "AirPods 5",
 }
 
 
