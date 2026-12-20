@@ -5,6 +5,11 @@ import os
 import subprocess
 import sys
 
+# Alfred runs scripts without a login shell, so /opt/homebrew/bin may be missing
+for _brew in ("/opt/homebrew/bin", "/usr/local/bin"):
+    if os.path.isdir(_brew) and _brew not in os.environ.get("PATH", "").split(":"):
+        os.environ["PATH"] = _brew + ":" + os.environ.get("PATH", "")
+
 # [ProductID]:"[icon file base name]"
 AIRPD_PRODUCT_INDX = {
     8194: "AirPods OG",
@@ -19,6 +24,7 @@ AIRPD_PRODUCT_INDX = {
     8223: "AirPods Max (USB-C)",
     8228: "AirPods Pro 2 with MagSafe Charging Case (USB-C)",
     8231: "AirPods Pro 3",
+    8240: "AirPods 5",
 }
 
 

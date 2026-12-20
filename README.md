@@ -10,7 +10,7 @@ Connect/disconnect your Apple headsets/earphones
 
 ## Supported Devices
 
-- AirPods 1/2/3/4
+- AirPods 1/2/3/4/5
 - AirPods Pro 1/2/3
 - AirPods Max 1/USB-C
 - Powerbeats Pro
